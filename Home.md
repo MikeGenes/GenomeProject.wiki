@@ -32,7 +32,7 @@ flowchart TD
 ```mermaid
 graph LR
     style flowchart-diagram --mermaid-flowchart-curve: linear;
-    A[Hard edge] --> B(Round edge)
+    A[Raw DNA Data] --> B[Trimmed_data]
     B --> C{Decision}
     C -->|One| D[Result one]
     C -->|Two| E[Result two]
