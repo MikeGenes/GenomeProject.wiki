@@ -28,6 +28,4 @@ A[Raw DNA Data] --> B{Trimming}
 J[Raw RNA data] --> B
 B --> |One| D[Trimmed DNA]
 B --> |Two| E[Trimmed RNA]
-C -->|One| D[Result one]
-C -->|Two| E[Result two]
 ```
