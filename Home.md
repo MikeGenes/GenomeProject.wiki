@@ -13,5 +13,11 @@ for the nosocomial infections in immunocompromised patients
 - Type of data
 The analysis will be performed on a set of the original data used by the research team that authored the article
 
+| Data  |      Origin    |  Type |  Tool |
+|----------|:-------------:|:------:|:-------:|
+| |  | ||
+|  | | ||
+|  | | ||
+
 ***
 
