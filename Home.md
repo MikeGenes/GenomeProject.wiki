@@ -24,8 +24,10 @@ The analysis will be performed on a set of the original data used by the researc
 
 ```mermaid
 flowchart TD
-    A[Hard edge] --> B(Round edge)
-    B --> C{Decision}
-    C -->|One| D[Result one]
-    C -->|Two| E[Result two]
+X[Bacterial DNA] --> G{Sequencing}
+G --> A    
+A[Raw DNA Data] --> B{Trimming}
+B --> C[Trimmed DNA]
+C -->|One| D[Result one]
+C -->|Two| E[Result two]
 ```
