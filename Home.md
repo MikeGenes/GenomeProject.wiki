@@ -26,7 +26,8 @@ The analysis will be performed on a set of the original data used by the researc
 flowchart TD
 A[Raw DNA Data] --> B{Trimming}
 J[Raw RNA data] --> B
-B --> C[Trimmed DNA]
+B --> |One| D[Trimmed DNA]
+B --> |Two| E[Trimmed RNA]
 C -->|One| D[Result one]
 C -->|Two| E[Result two]
 ```
