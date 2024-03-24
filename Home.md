@@ -24,12 +24,8 @@ The analysis will be performed on a set of the original data used by the researc
 
 ```mermaid
 flowchart TD
-X[Bacterial DNA] --> G{DNA Sequencing}
-X --> K[Transcriptome]
-K --> R{RNA sequencing}
-R --> J[Raw RNA data]
-G --> A    
 A[Raw DNA Data] --> B{Trimming}
+J[Raw RNA data] --> B
 B --> C[Trimmed DNA]
 C -->|One| D[Result one]
 C -->|Two| E[Result two]
