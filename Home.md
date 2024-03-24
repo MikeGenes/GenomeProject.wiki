@@ -29,11 +29,3 @@ flowchart TD
     C -->|One| D[Result one]
     C -->|Two| E[Result two]
 ```
-```mermaid
-graph LR
-    style flowchart-diagram --mermaid-flowchart-curve: linear;
-    A[Raw DNA Data] --> B[Trimmed DNA Data]
-    B --> C{Decision}
-    C -->|One| D[Result one]
-    C -->|Two| E[Result two]
-```
