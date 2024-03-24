@@ -26,7 +26,8 @@ The analysis will be performed on a set of the original data used by the researc
 flowchart TD
 X[Bacterial DNA] --> G{DNA Sequencing}
 X --> K[Transcriptome]
-K --> R[RNA sequencing]
+K --> R{RNA sequencing}
+R --> J[Raw RNA data]
 G --> A    
 A[Raw DNA Data] --> B{Trimming}
 B --> C[Trimmed DNA]
