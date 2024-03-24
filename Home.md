@@ -24,9 +24,17 @@ The analysis will be performed on a set of the original data used by the researc
 
 ```mermaid
 --mermaid-flowchart-curve: linear;
-flowchart
-A[Hard edge] --> B(Round edge)
-B --> C{Decision}
-C -->|One| D[Result one]
-C -->|Two| E[Result two]
+flowchart TD
+    A[Hard edge] --> B(Round edge)
+    B --> C{Decision}
+    C -->|One| D[Result one]
+    C -->|Two| E[Result two]
+```
+```mermaid
+graph LR
+    style flowchart-diagram --mermaid-flowchart-curve: linear;
+    A[Hard edge] --> B(Round edge)
+    B --> C{Decision}
+    C -->|One| D[Result one]
+    C -->|Two| E[Result two]
 ```
