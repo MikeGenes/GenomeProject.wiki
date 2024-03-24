@@ -20,4 +20,12 @@ The analysis will be performed on a set of the original data used by the researc
 |  | | ||
 
 ***
+# Workflow - Analyses/Data
 
+```mermaid
+–mermaid-flowchart-curve: linear;
+A[Hard edge] -->B(Round edge)
+    B --> C{Decision}
+    C -->|One| D[Result one]
+    C -->|Two| E[Result two]
+```
