@@ -28,7 +28,7 @@ The analysis will be performed on a set of the original data used by the researc
 <sub><sup>H_Serum - Heat Inactivated Serum</sub></sup>
 ***
 # Workflow - Analyses/Data
-
+There is a draw.io file in the code section, (might make it work)
 ```mermaid
 flowchart TD
 A[Raw DNA Data] --> B{Trimming}
@@ -36,3 +36,12 @@ J[Raw RNA data] --> B
 B --> |One| D[Trimmed DNA]
 B --> |Two| E[Trimmed RNA]
 ```
+***
+# Time Frame
+# Genome Analysis Project Timetable
+
+| Day       | Hours | Process/Task          | Status    | Data Type  | Software    | Estimated Time |
+|-----------|-------|-----------------------|-----------|------------|-------------|----------------|
+| 28/3      |  -    | Project plan/Github   | In Progress| Git/Wiki |  Github     |Constantly updated|
+|  2/4      |  3    | Reads QC              | Incomplete | Illumina/Pac?/Nano?| FastQC | 30m|
+|  8/4      |  -    | Preprocessing DNA/RNA | Incomplete | Illumina | Trimmomatic | 1h x 10(possibly more?) |
