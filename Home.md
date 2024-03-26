@@ -20,9 +20,11 @@ The analysis will be performed on a set of the original data used by the researc
 | Tn-Seq |_Enterococcus faecium_ E745 |BHI| Illumina|
 | Tn-Seq |_Enterococcus faecium_ E745 |Serum| Illumina|
 | Tn-Seq |_Enterococcus faecium_ E745 |H_Serum| Illumina|
-|  | | ||
+
 <sub><sup>BHI - Brain Heart infusion growth medium</sub></sup>
+
 <sub><sup>Serum - Human Serum</sub></sup>
+
 <sub><sup>H_Serum - Heat Inactivated Serum</sub></sup>
 ***
 # Workflow - Analyses/Data
