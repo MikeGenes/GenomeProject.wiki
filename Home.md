@@ -17,12 +17,12 @@ The analysis will be performed on a set of the original data used by the researc
 
 | Data  |      Organism    |Tissue| Growth Medium |  Tool |
 |----------|:-------------:|:------:|:------:|:-------:|
-| WGS| _Enterococcus faecium_ E745 | Rectal Swab| |Illumina PacBio Nanopore|
-| RNA-Seq |_Enterococcus faecium_ E745| |BHI| Illumina|
-| RNA-Seq |_Enterococcus faecium_ E745| |Serum| Illumina| 
-| Tn-Seq |_Enterococcus faecium_ E745| |BHI| Illumina|
-| Tn-Seq |_Enterococcus faecium_ E745| |Serum| Illumina|
-| Tn-Seq |_Enterococcus faecium_ E745| |H_Serum| Illumina|
+| WGS| _Enterococcus faecium_ E745 | Rectal Swab|N/a|Illumina PacBio Nanopore|
+| RNA-Seq |_Enterococcus faecium_ E745| N/a|BHI| Illumina|
+| RNA-Seq |_Enterococcus faecium_ E745| N/a|Serum| Illumina| 
+| Tn-Seq |_Enterococcus faecium_ E745| N/a|BHI| Illumina|
+| Tn-Seq |_Enterococcus faecium_ E745| N/a|Serum| Illumina|
+| Tn-Seq |_Enterococcus faecium_ E745| N/a|H_Serum| Illumina|
 
 <sub><sup>BHI - Brain Heart infusion growth medium</sub></sup>
 
