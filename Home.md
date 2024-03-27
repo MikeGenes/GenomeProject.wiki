@@ -43,19 +43,20 @@ B --> |Two| E[Trimmed RNA]
 # Time Frame
 # Genome Analysis Project Timetable
 
-| Date | Process                 | Data Type | Software         | Status          |
-|------|------------------------|-----------|------------------|-----------------|
-| 28-3 | Project Plan            | Tables/Wiki/Workflow | github | Constantly updated |
-| 30-3 | Reads Qc                | Illumina  | FastQC           | TBD             |
-| 2-4  | Trimming                | Illumina  | Trimmomatic      | TBD             |
-| 8-4  | Assembly                | PacBio    | Flye             | TBD             |
-| 9-4  | Evaluation              | Fasta     | CheckM/BCFtools  | TBD             |
-| 10-4 | Refinment               |           |                  | TBD             |
-| 14-4 | Annotation              |           | Prokka           | TBD             |
-| 22-4 | Functional Annotation  |           | BWA              | TBD             |
-| 24-4 | RNA Trimming            |           |                  | TBD             |
-| 2-5  | RNA mapping             |           | BWA              | TBD             |
-| 6-5  | RNA Read Counting       |           |                  | TBD             |
-| 8-5  | Diff.Expression         | Count Features | Hitseq        | TBD             |
-| 15-5 | Github Wiki             | Wiki pages| github           | TBB             |
+| Date | Process         | Data Type              | Software     | Estimated Time | Status            |
+|------|-----------------|------------------------|--------------|----------------|-------------------|
+| 28-3 | Project Plan    | Tables/Wiki/Workflow  | github       | N/a            | Constantly updated |
+| 30-3 | Reads Qc        | Illumina (DNA/RNA)     | FastQC       | 2 x 20mins     | TBD               |
+| 2-4  | Trimming        | Illumina (DNA/RNA)     | Trimmomatic  | 2 x 2hr        | TBD               |
+| 4-4  | Align           | Illumina (DNA/RNA)     | BWA          | 5hr (P.E.R.) - 20mins(S.R.) | TBD |
+| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Canu & Spades | 7hr (more)     | TBD               |
+| 9-4  | Evaluation      | Fasta                  | Quast        | 30mins         | TBD               |
+| 11-4 | Synteny Check   | Genome Assembly        | Blastn       |                | TBD               |
+| 14-4 | Annotation      |                        | Prokka       | 30mins         | TBD               |
+| 24-4 | RNA Trimming    |                        | FastQC       | 2 x 20mins     | TBD               |
+| 2-5  | RNA mapping     |                        | BWA          | 1hr            | TBD               |
+| 6-5  | RNA Read Counting|                       |              |                | TBD               |
+| 8-5  | Diff.Expression | Count Features         | Hitseq       | 5hr (P.E.R.) - 20mins(S.R.) | TBD |
+| 15-5 | Github Wiki     | Wiki pages             | github       | N/a            | TBD               |
+
 
