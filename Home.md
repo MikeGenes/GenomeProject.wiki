@@ -31,15 +31,9 @@ The analysis will be performed on a set of the original data used by the researc
 <sub><sup>H_Serum - Heat Inactivated Serum</sub></sup>
 ***
 # Workflow - Analyses/Data
-There is a draw.io file in the code section, (might make it work)
-```mermaid
-flowchart TD
-A[Raw DNA Data] --> B{Trimming}
-J[Raw RNA data] --> B
-B --> |One| D[Trimmed DNA]
-B --> |Two| E[Trimmed RNA]
-```
-***
+![Initial Workflow plan, Subject to change](https://github.com/MikeGenes/GenomeProject/blob/main/Genome_Analysis_workflow.drawio.png)
+
+
 # Time Frame
 # Genome Analysis Project Timetable
 
