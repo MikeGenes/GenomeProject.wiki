@@ -14,6 +14,8 @@ This Project, aims to reproduce the results of the given article, as a way to fa
 
 The objective is to identify the genes responsible for the survival of _Enterococcus faecium_ in the blood serum of immunocompromised patients that have been infected.
 
+- Genome assembly, Evaluation, Differential expression
+
 ## Type of sample
 The sample of the project we are analyzing, comes from the _Enterococcus faecium_ E745 Strain, a bacterium of interest for the nosocomial infections in immunocompromised (and other) patients.
 
