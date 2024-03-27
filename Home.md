@@ -1,34 +1,40 @@
 Welcome to the GenomeProject wiki!
 
-This Project page is with regards to Paper1 - [Zhang et al, 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9) for the Genome Analysis Course - MSc Bioinformatics Uppsala Univerisity
-
+This Project page is with regards to [Zhang et al, 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9) _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum_ for the Genome Analysis Course - MSc Bioinformatics Uppsala University
+***
+# Article/Study Goals
+- Identify Genes that are responsible for the proliferation of _Enterococcus faecium_ in patient's blood, as it is a low nutrient environment
+- Uncover the metabolic processes and/or mechanisms related to those genes and the fitness of the bacterium
+- Provide possible novel targets for therapeutic methods
+ 
+***
 # Overview of the project
-## - Goals
+## Goals
 This Project, aims to reproduce the results of the given article, as a way to familiarize ourselves with bioinformatics tools and techniques that are being taught throughout the course.
 
-Aim is to identify the genes responsible for the survival of _Enterococcus faecium_ in the blood serum of immunocompromised patients that have been infected.
+The objective is to identify the genes responsible for the survival of _Enterococcus faecium_ in the blood serum of immunocompromised patients that have been infected.
 
-## - Type of sample
-The sample of the project we are analyzing, comes from the _Enterococcus faecium_ E745 Strain, a bacterium of interest
-for the nosocomial infections in immunocompromised patients
+## Type of sample
+The sample of the project we are analyzing, comes from the _Enterococcus faecium_ E745 Strain, a bacterium of interest for the nosocomial infections in immunocompromised (and other) patients.
 
-## - Type of data
+## Data Information
 The analysis will be performed on a set of the original data used by the research team that authored the article
 
-| Data  |      Organism    |Tissue| Growth Medium |  Tool |
-|----------|:-------------:|:------:|:------:|:-------:|
-| WGS| _Enterococcus faecium_ E745 | Rectal Swab|N/a|Illumina PacBio Nanopore|
-| RNA-Seq |_Enterococcus faecium_ E745| N/a|BHI| Illumina|
-| RNA-Seq |_Enterococcus faecium_ E745| N/a|Serum| Illumina| 
-| Tn-Seq |_Enterococcus faecium_ E745| N/a|BHI| Illumina|
-| Tn-Seq |_Enterococcus faecium_ E745| N/a|Serum| Illumina|
-| Tn-Seq |_Enterococcus faecium_ E745| N/a|H_Serum| Illumina|
+| Data  |      Organism    |Tissue / Origin| Growth Medium |  Tool |Reads|
+|----------|:-------------:|:------:|:------:|:-------:|:-----|
+| WGS| _Enterococcus faecium_ E745 | Rectal Swab|N/a|Illumina|100 bp P_E |
+| WGS| _Enterococcus faecium_ E745 | Rectal Swab|N/a| PacBio | Long Read |
+| WGS| _Enterococcus faecium_ E745 | Rectal Swab|N/a| Nanopore| Long Read |
+| RNA-Seq |_Enterococcus faecium_ E745| Organic Material|BHI| Illumina|100 bp P_E|
+| RNA-Seq |_Enterococcus faecium_ E745| Organic Material|Serum| Illumina| 100 bp P_E|
+| Tn-Seq |_Enterococcus faecium_ E745| Organic Material|BHI| Illumina| 50 bp S|
+| Tn-Seq |_Enterococcus faecium_ E745| Organic Material|Serum| Illumina|50 bp S|
+| Tn-Seq |_Enterococcus faecium_ E745| Organic Material|H_Serum| Illumina|50 bp S |
 
-<sub><sup>BHI - Brain Heart infusion growth medium</sub></sup>
-
-<sub><sup>Serum - Human Serum</sub></sup>
-
-<sub><sup>H_Serum - Heat Inactivated Serum</sub></sup>
+<sub><sup>BHI - Brain Heart infusion growth medium</sub></sup>,
+<sub><sup>Serum - Human Serum</sub></sup>,
+<sub><sup>H_Serum - Heat Inactivated Serum</sub></sup>,
+<sub><sup>P_E - Paired Ends , S - Single end </sub></sup>
 ***
 # Workflow - Analyses/Data
 ![Initial Workflow plan, Subject to change](https://github.com/MikeGenes/GenomeProject/blob/main/Genome_Analysis_workflow.drawio.png)
@@ -37,20 +43,22 @@ The analysis will be performed on a set of the original data used by the researc
 # Time Frame
 # Genome Analysis Project Timetable
 
-| Date | Process         | Data Type              | Software     | Estimated Time | Status            |
-|------|-----------------|------------------------|--------------|----------------|-------------------|
-| 28-3 | Project Plan    | Tables/Wiki/Workflow  | github       | N/a            | Constantly updated |
-| 30-3 | Reads Qc        | Illumina (DNA/RNA)     | FastQC       | 2 x 20mins     | TBD               |
-| 2-4  | Trimming        | Illumina (DNA/RNA)     | Trimmomatic  | 2 x 2hr        | TBD               |
-| 4-4  | Align           | Illumina (DNA/RNA)     | BWA          | 5hr (P.E.R.) - 20mins(S.R.) | TBD |
-| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Canu & Spades | 7hr (more)     | TBD               |
-| 9-4  | Evaluation      | Fasta                  | Quast        | 30mins         | TBD               |
-| 11-4 | Synteny Check   | Genome Assembly        | Blastn       |                | TBD               |
-| 14-4 | Annotation      |                        | Prokka       | 30mins         | TBD               |
-| 24-4 | RNA Trimming    |                        | FastQC       | 2 x 20mins     | TBD               |
-| 2-5  | RNA mapping     |                        | BWA          | 1hr            | TBD               |
+| Date | Process         | Data Type              | Software     | Estimated Time | Status            | Failsafe|
+|------|-----------------|------------------------|--------------|----------------|-------------------:|:-----|
+| 28-3 | Project Plan    | Tables/Wiki/Workflow  | github - Draw.io  | N/a            | Constantly updated |
+| 1-4 | DNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | TBD               |
+| 1-4 | RNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | TBD               |
+| 1-4 | Tn_Seq Reads Qc     | Illumina      | FastQC       | 2 x 20mins     | TBD               |
+| 2-4  | Trimming DNA/RNA    | Illumina    | Trimmomatic  | 2 x 2hr        | TBD               |
+| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Flye / Canu / Spades | 7hr (more)     | TBD               |
+| 9-4  | Evaluation      | Assembled Genome Fasta     | Quast        | 60mins         | TBD               |
+| 11-4 | Synteny Check   | Genome Assembly / Reference Genome        | Blastn       |                | TBD               |
+| 14-4 | Annotation      | Assembled Genome       | Prokka       | 30mins         | TBD               |
+| 24-4 | RNA Trimming    |                        | FastQC       | 2 x 20mins     | TBD               | (in case missed Timeframe)|
+| 2-5  | RNA mapping     | Genome Assembly & RNA reads | BWA          | 1hr            | TBD          |
+| 2-5  | Tn_Seq mapping     | Tn_Seq reads             | BWA          | 1hr            | TBD          |
 | 6-5  | RNA Read Counting|                       |              |                | TBD               |
-| 8-5  | Diff.Expression | Count Features         | Hitseq       | 5hr (P.E.R.) - 20mins(S.R.) | TBD |
+| 8-5  | Diff.Expression | Count Features         | Hitseq / Deseq2      | 7hr (P_E) - 20mins(S) | TBD |
 | 15-5 | Github Wiki     | Wiki pages             | github       | N/a            | TBD               |
 
 
