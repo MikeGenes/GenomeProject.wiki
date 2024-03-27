@@ -1,0 +1,1 @@
+![Initial Workflow plan, Subject to change](https://github.com/MikeGenes/GenomeProject/blob/main/Genome_Analysis_workflow.drawio.png)
