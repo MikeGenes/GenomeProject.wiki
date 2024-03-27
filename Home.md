@@ -40,8 +40,19 @@ B --> |Two| E[Trimmed RNA]
 # Time Frame
 # Genome Analysis Project Timetable
 
-| Day       | Hours | Process/Task          | Status    | Data Type  | Software    | Estimated Time |
-|-----------|-------|-----------------------|-----------|------------|-------------|----------------|
-| 28/3      |  -    | Project plan/Github   | In Progress| Git/Wiki |  Github     |Constantly updated|
-|  2/4      |  3    | Reads QC              | Incomplete | Illumina/Pac?/Nano?| FastQC | 30m|
-|  8/4      |  -    | Preprocessing DNA/RNA | Incomplete | Illumina | Trimmomatic | 1h x 10(possibly more?) |
+| Date | Process                 | Data Type | Software         | Status          |
+|------|------------------------|-----------|------------------|-----------------|
+| 28-3 | Project Plan            | Tables/Wiki/Workflow | github | Constantly updated |
+| 30-3 | Reads Qc                | Illumina  | FastQC           | TBD             |
+| 2-4  | Trimming                | Illumina  | Trimmomatic      | TBD             |
+| 8-4  | Assembly                | PacBio    | Flye             | TBD             |
+| 9-4  | Evaluation              | Fasta     | CheckM/BCFtools  | TBD             |
+| 10-4 | Refinment               |           |                  | TBD             |
+| 14-4 | Annotation              |           | Prokka           | TBD             |
+| 22-4 | Functional Annotation  |           | BWA              | TBD             |
+| 24-4 | RNA Trimming            |           |                  | TBD             |
+| 2-5  | RNA mapping             |           | BWA              | TBD             |
+| 6-5  | RNA Read Counting       |           |                  | TBD             |
+| 8-5  | Diff.Expression         | Count Features | Hitseq        | TBD             |
+| 15-5 | Github Wiki             | Wiki pages| github           | TBB             |
+
