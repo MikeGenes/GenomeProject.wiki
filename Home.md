@@ -1,5 +1,6 @@
 Welcome to the GenomeProject wiki!
-This Project page is with regards to Paper1 - (add link to paper) for the Genome Analysis Course - MSc Bioinformatics Uppsala Univerisity
+
+This Project page is with regards to Paper1 - [Zhang et al, 2017](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9) for the Genome Analysis Course - MSc Bioinformatics Uppsala Univerisity
 
 # Overview of the project
 ## - Goals
