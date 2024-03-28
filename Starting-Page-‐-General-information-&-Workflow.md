@@ -56,11 +56,10 @@ The analysis will be performed on a set of the original data used by the researc
 | 9-4  | Evaluation      | Assembled Genome Fasta     | Quast        | 60mins         | TBD               |
 | 11-4 | Synteny Check   | Genome Assembly / Reference Genome        | Blastn       |                | TBD               |
 | 14-4 | Annotation      | Assembled Genome       | Prokka       | 30mins         | TBD               |
-| 24-4 | RNA Trimming    |                        | FastQC       | 2 x 20mins     | TBD               | (in case missed Timeframe)|
-| 2-5  | RNA mapping     | Genome Assembly & RNA reads | BWA          | 1hr            | TBD          |
-| 2-5  | Tn_Seq mapping     | Tn_Seq reads             | BWA          | 1hr            | TBD          |
-| 6-5  | RNA Read Counting|                       |              |                | TBD               |
-| 8-5  | Diff.Expression | Count Features         | Hitseq / Deseq2      | 7hr (P_E) - 20mins(S) | TBD |
+| 29-4  | RNA mapping     | Genome Assembly & RNA reads | BWA          | 1hr            | TBD          |
+| 30-4  | Tn_Seq mapping     | Tn_Seq reads             | BWA          | 1hr            | TBD          |
+| 3-5  | RNA Read Counting|                       |              |                | TBD               |
+| 5-5  | Diff.Expression | Count Features         | Hitseq / Deseq2      | 7hr (P_E) - 20mins(S) | TBD |
 | 15-5 | Github Wiki     | Wiki pages             | github       | N/a            | TBD               |
 
 
