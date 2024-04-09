@@ -45,21 +45,28 @@ The analysis will be performed on a set of the original data used by the researc
 # Time Frame
 # Genome Analysis Project Timetable
 
-| Date | Process         | Data Type              | Software     | Estimated Time | Status            | Failsafe|
-|------|-----------------|------------------------|--------------|----------------|-------------------:|:-----|
+| Date | Process         | Data Type              | Software     | Estimated Time | Status            | 
+|------|-----------------|------------------------|--------------|----------------|-------------------:|
 | 28-3 | Project Plan    | Tables/Wiki/Workflow  | github - Draw.io  | N/a            | Constantly updated |
-| 1-4 | DNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | TBD               |
-| 1-4 | RNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | TBD               |
-| 1-4 | Tn_Seq Reads Qc     | Illumina      | FastQC       | 2 x 20mins     | TBD               |
-| 2-4  | Trimming DNA/RNA    | Illumina    | Trimmomatic  | 2 x 2hr        | TBD               |
-| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Flye / Canu / Spades | 7hr (more)     | TBD               |
-| 9-4  | Evaluation      | Assembled Genome Fasta     | Quast        | 60mins         | TBD               |
-| 11-4 | Synteny Check   | Genome Assembly / Reference Genome        | Blastn       |                | TBD               |
-| 14-4 | Annotation      | Assembled Genome       | Prokka       | 30mins         | TBD               |
-| 29-4  | RNA mapping     | Genome Assembly & RNA reads | BWA          | 1hr            | TBD          |
-| 30-4  | Tn_Seq mapping     | Tn_Seq reads             | BWA          | 1hr            | TBD          |
-| 3-5  | RNA Read Counting|                       |              |                | TBD               |
-| 5-5  | Diff.Expression | Count Features         | Hitseq / Deseq2      | 7hr (P_E) - 20mins(S) | TBD |
-| 15-5 | Github Wiki     | Wiki pages             | github       | N/a            | TBD               |
+| 1-4 | DNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | Complete - All data clean/trimmed already |
+| 2-4  | Trimming DNA/RNA    | Illumina    | Trimmomatic  | 2 x 2hr        | Complete         |
+| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Canu(g3) / Spades(g4/5) | 5h  | Complete |               
+| 9-4  | Evaluation      | Assembled Genomes    | Quast - All assemblies w/ Ref     | 60mins         | Complete   |        
+| 9-4 | Annotation      | Assembled Genome / PacBio    | Prokka       | 30mins         | Complete          |
+| 10-4 | Synteny Check   | Genome Assembly / Reference Genome        | MUMmerplot / Blastn-Artemis      |    | In progress|
+| 12-4  | RNA mapping     | Genome Assembly & RNA Paired reads | BWA          | 20mins per file    | Complete          |
+| 25-4  | RNA Read Counting| Genome - aligned RNA reads     | Htseq              | 7hr              | In progress            |
+| 30-4  | Diff.Expression | Count Features         | Deseq2      | 30mins(S) | TBD |
+| 30-4  | Tn_Seq mapping     | Genome assembly & Tn_Seq reads Single        | BWA          | 20mins per file      | TBD          |
+| 15-5 | Github Wiki     | Wiki pages             | github       | N/a            | In Progress               |
 
+### Extra Analyses
+
+● Plasmid identification
+
+● SNP calling
+
+● Evaluate antibiotic resistance potential
+
+● Identify essential genes for growth in human serum based on the Tn-Seq data analysis
 
