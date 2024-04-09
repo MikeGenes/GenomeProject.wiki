@@ -50,7 +50,8 @@ The analysis will be performed on a set of the original data used by the researc
 | 28-3 | Project Plan    | Tables/Wiki/Workflow  | github - Draw.io  | N/a            | Constantly updated |
 | 1-4 | DNA Reads Qc        | Illumina      | FastQC       | 2 x 20mins     | Complete - All data clean/trimmed already |
 | 2-4  | Trimming DNA/RNA    | Illumina    | Trimmomatic  | 2 x 2hr        | Complete         |
-| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Canu(g3) / Spades(g4/5) | 5h  | Complete |               
+| 8-4  | G.Assembly      | PacBio – Illumina/Nanopore | Canu(g3) / Spades(g4/5) | 5h  | Complete |     
+| 8-4  | G.Assembly Refinement     | PacBio – Illumina | Bwa / Pilon | 2h  | Complete |          
 | 9-4  | Evaluation      | Assembled Genomes    | Quast - All assemblies w/ Ref     | 60mins         | Complete   |        
 | 9-4 | Annotation      | Assembled Genome / PacBio    | Prokka       | 30mins         | Complete          |
 | 10-4 | Synteny Check   | Genome Assembly / Reference Genome        | MUMmerplot / Blastn-Artemis      |    | In progress|
